@@ -106,6 +106,7 @@ generate_pd_start_deposits_and_blockers = {
 				NOR = {
 					has_origin = origin_machine
 					has_origin = origin_synthetic_fertility
+					has_origin = origin_cosmic_dawn
 					is_gestalt = yes
 				}
 			}
@@ -118,7 +119,8 @@ generate_pd_start_deposits_and_blockers = {
 	else_if = {
 		limit = {
 			owner = {
-				is_gestalt = yes
+				is_hive_empire = yes
+				NOT = { has_origin = origin_cosmic_dawn }
 			}
 		}
 
@@ -129,7 +131,7 @@ generate_pd_start_deposits_and_blockers = {
 
 	if = {
 		limit = {
-			has_planet_flag = planet_unity
+			has_carrier_flag = planet_unity
 		}
 		remove_deposit = d_failing_infrastructure
 		add_deposit = d_forgotten_civilization
@@ -239,7 +241,7 @@ generate_pd_start_deposits_and_blockers = {
 			add_deposit = d_rugged_woods
 
 			if = {
-				limit = { owner = { is_lithoid_empire = yes } }
+				limit = { owner = { is_lithoid_or_infernal_empire = yes } }
 				add_deposit = d_rich_mountain
 			}
 			else = {
@@ -289,7 +291,7 @@ generate_pd_start_deposits_and_blockers = {
 		if = {
 			limit = { owner = { is_machine_empire = no } }
 			if = {
-				limit = { owner = { is_lithoid_empire = yes } }
+				limit = { owner = { is_lithoid_or_infernal_empire = yes } }
 				add_deposit = d_submerged_ore_veins
 			}
 			else = {
@@ -342,7 +344,7 @@ generate_pd_start_deposits_and_blockers = {
 			add_deposit = d_green_hills
 
 			if = {
-				limit = { owner = { is_lithoid_empire = yes } }
+				limit = { owner = { is_lithoid_or_infernal_empire = yes } }
 				add_deposit = d_submerged_ore_veins
 			}
 			else = {
@@ -394,7 +396,7 @@ generate_pd_start_deposits_and_blockers = {
 			add_deposit = d_lichen_fields
 
 			if = {
-				limit = { owner = { is_lithoid_empire = yes } }
+				limit = { owner = { is_lithoid_or_infernal_empire = yes } }
 				add_deposit = d_rich_mountain
 			}
 			else = {
@@ -446,7 +448,7 @@ generate_pd_start_deposits_and_blockers = {
 			add_deposit = d_forgiving_tundra
 
 			if = {
-				limit = { owner = { is_lithoid_empire = yes } }
+				limit = { owner = { is_lithoid_or_infernal_empire = yes } }
 				add_deposit = d_rich_mountain
 			}
 			else = {
@@ -498,7 +500,7 @@ generate_pd_start_deposits_and_blockers = {
 			add_deposit = d_forgiving_tundra
 
 			if = {
-				limit = { owner = { is_lithoid_empire = yes } }
+				limit = { owner = { is_lithoid_or_infernal_empire = yes } }
 				add_deposit = d_rich_mountain
 			}
 			else = {
@@ -550,14 +552,14 @@ generate_pd_start_deposits_and_blockers = {
 			add_deposit = d_nutritious_mudland
 
 			if = {
-				limit = { owner = { is_lithoid_empire = yes } }
+				limit = { owner = { is_lithoid_or_infernal_empire = yes } }
 				add_deposit = d_rich_mountain
 			}
 			else = {
 				add_deposit = d_marvelous_oasis
 			}
 		}
-		set_planet_flag = tasty_desert
+		set_carrier_flag = tasty_desert
 	}
 
 	if = {
@@ -603,7 +605,7 @@ generate_pd_start_deposits_and_blockers = {
 			add_deposit = d_bountiful_plains
 
 			if = {
-				limit = { owner = { is_lithoid_empire = yes } }
+				limit = { owner = { is_lithoid_or_infernal_empire = yes } }
 				add_deposit = d_rich_mountain
 			}
 			else = {
@@ -655,7 +657,7 @@ generate_pd_start_deposits_and_blockers = {
 			add_deposit = d_bountiful_plains
 
 			if = {
-				limit = { owner = { is_lithoid_empire = yes } }
+				limit = { owner = { is_lithoid_or_infernal_empire = yes } }
 				add_deposit = d_rich_mountain
 			}
 			else = {

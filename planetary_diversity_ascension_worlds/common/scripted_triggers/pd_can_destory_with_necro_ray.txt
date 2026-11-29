@@ -2,12 +2,30 @@
 
 can_destroy_planet_with_PLANET_KILLER_PD_NECRO_RAY = {
 	custom_tooltip = {
+		fail_text = is_own_consecrated_world
+		NOT = {
+			has_planet_flag = consecrated@from.owner
+		}
+	}
+	custom_tooltip = {
 		fail_text = is_habitable_non_artificial
 		OR = {
 			is_colonizable = yes
 			is_colony = yes
 		}
 		is_artificial = no
+	}
+	custom_tooltip = {
+		fail_text = fotd_cant_collossus
+		NOT = { has_planet_flag = fotd_seperatist_planet@from.owner }
+		exists = from.owner
+		from.owner = {
+			NOT = { has_country_flag = fotd_seperatist_country@from.owner }
+		}
+	}
+	custom_tooltip = {
+		fail_text = lathe_cant_colossus
+		NOT = { is_planet_class = pc_cosmogenesis_world }
 	}
 	custom_tooltip = {
 		fail_text = is_not_necro

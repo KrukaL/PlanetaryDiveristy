@@ -170,6 +170,7 @@ decision_pd_build_dayside_farm = {
 		is_moon = no
 		owner = {
 			has_technology = tech_power_hub_1
+			is_nomadic = no
 		}
 		NOT = { has_deposit = d_dayside_farm }
 	}

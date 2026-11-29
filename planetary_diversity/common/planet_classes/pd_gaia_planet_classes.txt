@@ -9,6 +9,10 @@ pc_pd_dry_gaia = {
 	icon = GFX_planet_type_pdhotgaia
 	icon_large = GFX_planet_type_pdhotgaia_big
 
+	auto_trait_prio = {
+		trait_auto_pc_gaia_preference
+	}
+
 	atmosphere_color		= hsv { 0.58	0.3 0.7 }
 	atmosphere_intensity	= 1.0
 	atmosphere_width		= 0.3
@@ -39,6 +43,8 @@ pc_pd_dry_gaia = {
 	district_set = standard
 	starting_planet = no
 	uses_alternative_skies_for_moons = yes
+	uses_alternative_skies_if_has_orbital_ring = yes
+	can_have_no_pop_colony = yes
 
 	carry_cap_per_free_district = @carry_cap_high
 	climate = "dry"
@@ -50,6 +56,10 @@ pc_pd_cold_gaia = {
 	entity_scale = @planet_standard_scale
 	icon = GFX_planet_type_pdcoldgaia
 	icon_large = GFX_planet_type_pdcoldgaiaa_big
+
+	auto_trait_prio = {
+		trait_auto_pc_gaia_preference
+	}
 
 	atmosphere_color		= hsv { 0.58	0.3 0.7 }
 	atmosphere_intensity	= 1.0
@@ -81,6 +91,8 @@ pc_pd_cold_gaia = {
 	district_set = standard
 	starting_planet = no
 	uses_alternative_skies_for_moons = yes
+	uses_alternative_skies_if_has_orbital_ring = yes
+	can_have_no_pop_colony = yes
 
 	carry_cap_per_free_district = @carry_cap_high
 	climate = "cold"
@@ -94,6 +106,10 @@ pc_pd_wet_gaia = {
 	icon_large = GFX_planet_type_gaia_big
 	picture = pc_gaia
 
+	auto_trait_prio = {
+		trait_auto_pc_gaia_preference
+	}
+
 	atmosphere_color		= hsv { 0.58	0.3 0.7 }
 	atmosphere_intensity	= 1.0
 	atmosphere_width		= 0.5
@@ -124,6 +140,8 @@ pc_pd_wet_gaia = {
 	district_set = standard
 	starting_planet = no
 	uses_alternative_skies_for_moons = yes
+	uses_alternative_skies_if_has_orbital_ring = yes
+	can_have_no_pop_colony = yes
 
 	carry_cap_per_free_district = @carry_cap_high
 	climate = "wet"
